@@ -1,4 +1,4 @@
-Le **lion **est un Zodiak qui se bat au corps à corps. L'entièreté de ses capacités repose sur les dégâts. Son passif fait de lui la plus grande menace lorsqu'il obtient une élimination.
+Le **lion** est un Zodiak qui se bat au corps à corps. L'entièreté de ses capacités repose sur les dégâts. Son passif fait de lui la plus grande menace lorsqu'il obtient une élimination.
 
 | Niveau|Arme|Passif|Actif|
 |------------|------------|------------|-------------|
