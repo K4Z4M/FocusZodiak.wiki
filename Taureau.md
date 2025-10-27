@@ -1,5 +1,8 @@
 Le **Taureau** est un Zodiak qui se bat au corps à corps. Son actif lui donne un boost de vitesse, ce qui fait de lui une menace ou une cible dur à atteindre. Son passif fait de lui, un adversaire redoutable en équipe ou même en 1v1 au niveau 7.
 
+
+
+
 | Niveau|Arme|Passif|Actif|
 |------------|------------|------------|-------------|
 |1|Épée en bois|Gagne force I quand il y a au moins 4 ennemis proches|/|
