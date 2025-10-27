@@ -1,4 +1,4 @@
-La **vierge** est un Zodiak qui n'aime pas les combats trop long. Son kit repose sur la furtivité et l'assassinat rapide. Son invisibilité lui permet de bénéficier de son passif de la meilleur manière. Mais attention! sans armure, elle devient très vulnérable
+La **vierge** est un Zodiak qui n'aime pas les combats trop long. Son kit repose sur la furtivité et l'assassinat rapide. Son invisibilité lui permet de bénéficier de son passif de la meilleur manière. Mais attention! sans armure, elle devient très vulnérable...
 
 | Niveau|Arme|Passif|Actif|
 |------------|------------|------------|-------------|
